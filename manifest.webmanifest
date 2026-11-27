@@ -1,0 +1,19 @@
+{
+  "name": "Варшава — путівник на осінь і зиму 2026",
+  "short_name": "Варшава",
+  "description": "26 місць у Варшаві: фотографії, мапи, пішохідні маршрути від вул. Kolejowa, 49a та громадський транспорт.",
+  "lang": "uk",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F6F9",
+  "theme_color": "#F4F6F9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
